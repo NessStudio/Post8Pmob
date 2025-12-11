@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "537568530212",
+    "project_id": "prakpmob8-8bdb5",
+    "storage_bucket": "prakpmob8-8bdb5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:537568530212:android:ff3848853813d633e5adb1",
+        "android_client_info": {
+          "package_name": "com.nemesis.prakpmob8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1C42Io7eyHuZZIz3iiu7d3jMV-GLwMHk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
